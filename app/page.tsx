@@ -741,11 +741,13 @@ const Footer: React.FC = () => {
           <div>
             <h4 className="text-sm font-semibold tracking-wider uppercase mb-4">Get in Touch</h4>
             <ul className="space-y-2">
-              <li className="text-[#737373]">hello@bzads.com</li>
-              <li className="text-[#737373]">+1 (555) 123-4567</li>
+              <li className="text-[#737373]"><a href="mailto:infomultaigroup@gmail.com">infomultaigroup@gmail.com</a></li>
+              <li className="text-[#737373]"><a href="tel:+917995514547">+91 79955 14547</a></li>
+              <li className="text-[#737373]"><a href="https://wa.me/918897955253" target="_blank" rel="noopener noreferrer" className="hover:text-white transition flex items-center gap-2">
+               WhatsApp
+            </a></li>
               <li className="text-[#737373] mt-4">
-                123 Creative Ave<br />
-                New York, NY 10001
+                 Hyderabad, India
               </li>
             </ul>
           </div>
